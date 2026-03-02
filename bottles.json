@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "material": "Plastic",
+    "capacityML": 500,
+    "price": 25,
+    "color": "Transparent",
+    "reusable": false
+  },
+  {
+    "id": 2,
+    "brand": "Bisleri",
+    "material": "Plastic",
+    "capacityML": 1000,
+    "price": 40,
+    "color": "Transparent",
+    "reusable": false
+  },
+  {
+    "id": 3,
+    "brand": "Milton",
+    "material": "Stainless Steel",
+    "capacityML": 750,
+    "price": 850,
+    "color": "Silver",
+    "reusable": true
+  },
+  {
+    "id": 4,
+    "brand": "Tupperware",
+    "material": "Plastic",
+    "capacityML": 600,
+    "price": 450,
+    "color": "Blue",
+    "reusable": true
+  },
+  {
+    "id": 5,
+    "brand": "Hydro Flask",
+    "material": "Insulated Steel",
+    "capacityML": 1000,
+    "price": 3200,
+    "color": "Black",
+    "reusable": true
+  }
+]
